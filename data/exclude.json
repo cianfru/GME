@@ -5002,5 +5002,9 @@
 "0x6fd41c212afff4a24e5e4b561eb79456f4212786": {
 "name": "contract",
 "kind": "mm"
+},
+"0xb78cbc0d52eb89fc36806fd28204eafee1ed186b": {
+"name": "contract",
+"kind": "mm"
 }
 }
