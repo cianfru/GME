@@ -1,26 +1,20 @@
 {
  "summary": {
-  "asOf": "2026-11-30T23:22:47Z",
-  "since": "2026-11-30T08:23:11Z",
-  "price": 7.005643487229442e-06,
-  "mcap": 2947204.1586425537,
-  "pool": 40477273014.32637,
+  "asOf": "2026-12-01T15:48:47Z",
+  "since": "2026-11-30T23:22:47Z",
+  "price": 7.0114483205299126e-06,
+  "mcap": 2949646.193963729,
+  "pool": 40730387144.87208,
   "watchedGroups": 22,
-  "alerts": 2,
-  "high": 1
+  "alerts": 1,
+  "high": 0
  },
  "alerts": [
   {
-   "kind": "new_vault",
-   "severity": "high",
-   "text": "New buy-and-forward holding wallet 0xe9d3\u20260b7b: 1 fresh wallet(s) forwarded 0.11B (bought for $539)",
-   "wallet": "0xe9d316db473ff448626431e9448b42ed576c0b7b"
-  },
-  {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME +0.05B since last run (net selling into the pool); pool now 40.48B, market cap $2.95M",
-   "delta": 51747121.2086792
+   "text": "Pool GME +0.25B since last run (net selling into the pool); pool now 40.73B, market cap $2.95M",
+   "delta": 253114130.5457077
   }
  ]
 }
