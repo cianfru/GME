@@ -1,20 +1,40 @@
 {
  "summary": {
-  "asOf": "2026-12-01T15:48:47Z",
-  "since": "2026-11-30T23:22:47Z",
-  "price": 7.0114483205299126e-06,
-  "mcap": 2949646.193963729,
-  "pool": 40730387144.87208,
-  "watchedGroups": 22,
-  "alerts": 1,
-  "high": 0
+  "asOf": "2026-12-02T11:35:23Z",
+  "since": "2026-12-01T15:48:47Z",
+  "price": 7.044901007189509e-06,
+  "mcap": 2963719.4047145545,
+  "pool": 40681410401.34562,
+  "watchedGroups": 23,
+  "alerts": 4,
+  "high": 1
  },
  "alerts": [
   {
+   "kind": "new_vault",
+   "severity": "high",
+   "text": "New buy-and-forward holding wallet 0xc2c3\u20264c18: 1 fresh wallet(s) forwarded 0.17B (bought for $690)",
+   "wallet": "0xc2c3131af46aea344042b3d20094114c953d4c18"
+  },
+  {
+   "kind": "new_accumulator",
+   "severity": "medium",
+   "text": "New quiet accumulator 0x2d07\u20269ac6 (2 wallet(s)): +0.43B in 90 days (0.10% of supply), spent $3,187; 1 fresh wallet(s) buy\u2192forward; new to GME",
+   "wallet": "0x2d0723a276de9bddce7d7fa5df7c278d89139ac6"
+  },
+  {
+   "kind": "flow",
+   "severity": "info",
+   "text": "Accumulator 9ac6: bought on DEX 0.10B GME (~$690, 0.02% of supply)",
+   "group": "Accumulator 9ac6",
+   "what": "bought on DEX",
+   "tokens": 97896698.48174562
+  },
+  {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME +0.25B since last run (net selling into the pool); pool now 40.73B, market cap $2.95M",
-   "delta": 253114130.5457077
+   "text": "Pool GME -0.05B since last run (net buying out of the pool); pool now 40.68B, market cap $2.96M",
+   "delta": -48976743.52645874
   }
  ]
 }
