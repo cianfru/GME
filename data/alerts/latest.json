@@ -1,34 +1,34 @@
 {
  "summary": {
-  "asOf": "2026-12-04T16:12:47Z",
-  "since": "2026-12-04T06:15:59Z",
-  "price": 6.549663466261151e-06,
-  "mcap": 2755377.9236214035,
-  "pool": 41288349402.39435,
+  "asOf": "2026-12-05T00:22:59Z",
+  "since": "2026-12-04T16:12:47Z",
+  "price": 5.729039289955223e-06,
+  "mcap": 2410149.538891263,
+  "pool": 40775319240.25554,
   "watchedGroups": 24,
   "alerts": 3,
-  "high": 1
+  "high": 0
  },
  "alerts": [
   {
-   "kind": "new_vault",
-   "severity": "high",
-   "text": "New buy-and-forward holding wallet 0x471a\u20260f7c: 1 fresh wallet(s) forwarded 0.10B (bought for $579)",
-   "wallet": "0x471a5b66f12503bd58c30ea8bf5bc7ba25ef0f7c"
-  },
-  {
    "kind": "flow",
    "severity": "info",
-   "text": "Holding wallet 0f7c: bought on DEX 0.09B GME (~$579, 0.02% of supply)",
-   "group": "Holding wallet 0f7c",
+   "text": "Accumulator 24d9: bought on DEX 0.48B GME (~$2,741, 0.11% of supply)",
+   "group": "Accumulator 24d9",
    "what": "bought on DEX",
-   "tokens": 88476196.9610159
+   "tokens": 478474128.8657237
   },
   {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME -0.19B since last run (net buying out of the pool); pool now 41.29B, market cap $2.76M",
-   "delta": -185484481.49837494
+   "text": "Pool GME -0.51B since last run (net buying out of the pool); pool now 40.78B, market cap $2.41M",
+   "delta": -513030162.1388092
+  },
+  {
+   "kind": "balance",
+   "severity": "info",
+   "text": "Accumulator 24d9: holdings +0.48B since last run, now 1.76B (0.42%)",
+   "group": "Accumulator 24d9"
   }
  ]
 }
