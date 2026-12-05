@@ -1,34 +1,20 @@
 {
  "summary": {
-  "asOf": "2026-12-05T00:22:59Z",
-  "since": "2026-12-04T16:12:47Z",
+  "asOf": "2026-12-05T08:11:23Z",
+  "since": "2026-12-05T00:22:59Z",
   "price": 5.729039289955223e-06,
   "mcap": 2410149.538891263,
-  "pool": 40775319240.25554,
-  "watchedGroups": 24,
-  "alerts": 3,
+  "pool": 40217503837.26204,
+  "watchedGroups": 23,
+  "alerts": 1,
   "high": 0
  },
  "alerts": [
   {
-   "kind": "flow",
-   "severity": "info",
-   "text": "Accumulator 24d9: bought on DEX 0.48B GME (~$2,741, 0.11% of supply)",
-   "group": "Accumulator 24d9",
-   "what": "bought on DEX",
-   "tokens": 478474128.8657237
-  },
-  {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME -0.51B since last run (net buying out of the pool); pool now 40.78B, market cap $2.41M",
-   "delta": -513030162.1388092
-  },
-  {
-   "kind": "balance",
-   "severity": "info",
-   "text": "Accumulator 24d9: holdings +0.48B since last run, now 1.76B (0.42%)",
-   "group": "Accumulator 24d9"
+   "text": "Pool GME -0.56B since last run (net buying out of the pool); pool now 40.22B, market cap $2.41M",
+   "delta": -557815402.9934998
   }
  ]
 }
