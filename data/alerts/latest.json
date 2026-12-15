@@ -1,34 +1,40 @@
 {
  "summary": {
-  "asOf": "2026-12-14T15:38:47Z",
-  "since": "2026-12-14T00:41:47Z",
-  "price": 5.602910338216563e-06,
-  "mcap": 2357088.3501843256,
-  "pool": 42448237253.4282,
-  "watchedGroups": 23,
-  "alerts": 3,
+  "asOf": "2026-12-15T12:57:47Z",
+  "since": "2026-12-14T15:38:47Z",
+  "price": 5.273505997534287e-06,
+  "mcap": 2218511.238102699,
+  "pool": 41767317838.500275,
+  "watchedGroups": 24,
+  "alerts": 4,
   "high": 0
  },
  "alerts": [
   {
    "kind": "new_accumulator",
    "severity": "medium",
-   "text": "New quiet accumulator 0x7ee1\u202650aa (2 wallet(s)): +0.61B in 90 days (0.14% of supply), spent $6,212; 11 small buys; new to GME; 2 linked wallets",
-   "wallet": "0x7ee1c773ed3a3c69f08d5037207541712ea050aa"
+   "text": "New quiet accumulator 0x5005\u2026996d (1 wallet(s)): +0.50B in 90 days (0.12% of supply), spent $3,449; ",
+   "wallet": "0x5005da9c00aae2f6e1f48eaa3753f2586bff996d"
   },
   {
    "kind": "flow",
    "severity": "info",
-   "text": "Accumulator 50aa: bought on DEX 0.61B GME (~$3,409, 0.14% of supply)",
+   "text": "Accumulator 50aa: bought on DEX 0.70B GME (~$3,693, 0.17% of supply)",
    "group": "Accumulator 50aa",
    "what": "bought on DEX",
-   "tokens": 608415907.5801235
+   "tokens": 700314618.8080292
   },
   {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME -0.11B since last run (net buying out of the pool); pool now 42.45B, market cap $2.36M",
-   "delta": -112602350.90232086
+   "text": "Pool GME -0.68B since last run (net buying out of the pool); pool now 41.77B, market cap $2.22M",
+   "delta": -680919414.9279251
+  },
+  {
+   "kind": "balance",
+   "severity": "info",
+   "text": "Accumulator 50aa: holdings +0.70B since last run, now 1.31B (0.31%)",
+   "group": "Accumulator 50aa"
   }
  ]
 }
