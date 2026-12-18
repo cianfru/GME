@@ -1,20 +1,26 @@
 {
  "summary": {
-  "asOf": "2026-12-18T11:42:23Z",
-  "since": "2026-12-18T05:13:47Z",
+  "asOf": "2026-12-18T17:37:35Z",
+  "since": "2026-12-18T11:42:23Z",
   "price": 5.818679400309337e-06,
   "mcap": 2447860.236916135,
-  "pool": 41503628037.42783,
-  "watchedGroups": 22,
-  "alerts": 1,
+  "pool": 41258309519.35721,
+  "watchedGroups": 23,
+  "alerts": 2,
   "high": 0
  },
  "alerts": [
   {
+   "kind": "new_accumulator",
+   "severity": "medium",
+   "text": "New quiet accumulator 0xd1fc\u202675e6 (1 wallet(s)): +0.43B in 90 days (0.10% of supply), spent $2,849; 18 small buys",
+   "wallet": "0xd1fce3a2d9ccab802cb26512f0133d13c0bb75e6"
+  },
+  {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME +0.05B since last run (net selling into the pool); pool now 41.50B, market cap $2.45M",
-   "delta": 53207733.59435272
+   "text": "Pool GME -0.25B since last run (net buying out of the pool); pool now 41.26B, market cap $2.45M",
+   "delta": -245318518.0706253
   }
  ]
 }
