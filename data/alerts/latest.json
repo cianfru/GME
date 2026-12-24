@@ -1,20 +1,34 @@
 {
  "summary": {
-  "asOf": "2026-12-24T08:13:47Z",
-  "since": "2026-12-24T00:16:47Z",
+  "asOf": "2026-12-24T16:19:47Z",
+  "since": "2026-12-24T08:13:47Z",
   "price": 6.291084847885067e-06,
   "mcap": 2646596.484656769,
-  "pool": 40998163320.250595,
+  "pool": 40532772532.660614,
   "watchedGroups": 25,
-  "alerts": 1,
+  "alerts": 3,
   "high": 0
  },
  "alerts": [
   {
+   "kind": "new_accumulator",
+   "severity": "medium",
+   "text": "New quiet accumulator 0x3e53\u2026cfe2 (1 wallet(s)): +0.54B in 90 days (0.13% of supply), spent $3,369; new to GME",
+   "wallet": "0x3e5366362b49fce1ccc4b191193f5980dab1cfe2"
+  },
+  {
+   "kind": "flow",
+   "severity": "info",
+   "text": "Accumulator cfe2: bought on DEX 0.54B GME (~$3,369, 0.13% of supply)",
+   "group": "Accumulator cfe2",
+   "what": "bought on DEX",
+   "tokens": 535462624.1045936
+  },
+  {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME +0.07B since last run (net selling into the pool); pool now 41.00B, market cap $2.65M",
-   "delta": 66114854.62062073
+   "text": "Pool GME -0.47B since last run (net buying out of the pool); pool now 40.53B, market cap $2.65M",
+   "delta": -465390787.5899811
   }
  ]
 }
