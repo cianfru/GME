@@ -1,20 +1,34 @@
 {
  "summary": {
-  "asOf": "2026-12-24T21:04:11Z",
-  "since": "2026-12-24T16:19:47Z",
-  "price": 6.291084847885067e-06,
-  "mcap": 2646596.484656769,
-  "pool": 40674328089.44806,
+  "asOf": "2026-12-25T01:28:35Z",
+  "since": "2026-12-24T21:04:11Z",
+  "price": 6.5307419798632095e-06,
+  "mcap": 2747417.843508654,
+  "pool": 40151396935.667114,
   "watchedGroups": 25,
-  "alerts": 1,
+  "alerts": 3,
   "high": 0
  },
  "alerts": [
   {
+   "kind": "flow",
+   "severity": "info",
+   "text": "Accumulator cfe2: bought on DEX 0.46B GME (~$3,037, 0.11% of supply)",
+   "group": "Accumulator cfe2",
+   "what": "bought on DEX",
+   "tokens": 464987421.26146424
+  },
+  {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME +0.14B since last run (net selling into the pool); pool now 40.67B, market cap $2.65M",
-   "delta": 141555556.78744507
+   "text": "Pool GME -0.52B since last run (net buying out of the pool); pool now 40.15B, market cap $2.75M",
+   "delta": -522931153.7809448
+  },
+  {
+   "kind": "balance",
+   "severity": "info",
+   "text": "Accumulator cfe2: holdings +0.46B since last run, now 1.00B (0.24%)",
+   "group": "Accumulator cfe2"
   }
  ]
 }
