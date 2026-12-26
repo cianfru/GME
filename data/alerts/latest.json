@@ -1,10 +1,10 @@
 {
  "summary": {
-  "asOf": "2026-12-26T04:34:35Z",
-  "since": "2026-12-26T00:54:47Z",
+  "asOf": "2026-12-26T13:37:47Z",
+  "since": "2026-12-26T04:34:35Z",
   "price": 6.752138926668171e-06,
   "mcap": 2840557.325060033,
-  "pool": 41046281695.993034,
+  "pool": 41039108284.65036,
   "watchedGroups": 25,
   "alerts": 1,
   "high": 0
@@ -13,8 +13,8 @@
   {
    "kind": "pool",
    "severity": "info",
-   "text": "Pool GME +0.60B since last run (net selling into the pool); pool now 41.05B, market cap $2.84M",
-   "delta": 595770267.7553787
+   "text": "Pool GME -0.01B since last run (net buying out of the pool); pool now 41.04B, market cap $2.84M",
+   "delta": -7173411.342674255
   }
  ]
 }
