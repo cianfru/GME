@@ -5178,5 +5178,9 @@
 "0x86f5fa52cb6f5a222b0bb8efc0812466f098285a": {
 "name": "contract",
 "kind": "mm"
+},
+"0x2908c0ac090eccc0e6b40c80458c2f5029a7372e": {
+"name": "contract",
+"kind": "mm"
 }
 }
